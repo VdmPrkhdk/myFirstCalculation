@@ -12,8 +12,11 @@
     <div class="calc">
     <input class="screen" type="text" readonly value="0">
     <input class="btn btn-fn" class="btn" type="button" value="C" onclick="clearBt()">
-    <input class="btn btn-op" type="button" value="+" onclick="plusBt()">
-    <input class="btn btn-op" type="button" value="-" onclick="minusBt()">
+    <input class="btn btn-fn" type="button" value="DEL" onclick="delBt()">
+    <input class="btn btn-op" type="button" value="/" onclick="delenBt()">
+        <input class="btn btn-op" class="btn" type="button" value="*" onclick="mnorzBt()">
+        <input class="btn btn-op" type="button" value="+" onclick="plusBt()">
+        <input class="btn btn-op" type="button" value="-" onclick="minusBt()">
 
     <input class="btn" type="button" value="7" onclick="liczbyBt(7)">
     <input class="btn" type="button" value="8" onclick="liczbyBt(8)">
@@ -28,7 +31,7 @@
     <input class="btn" type="button" value="3" onclick="liczbyBt(3)">
 
     <input class="btn btn-dn" type="button" value="0" onclick="liczbyBt(0)">
-    <input class="btn btn-dn" type="button" value="," onclick="(',')">
+    <input class="btn btn-dn" type="button" value="," onclick="przeczinekBt()">
     <input class="btn btn-dw" type="button" value="=" onclick="rownoBt()">
   </div></div>
   </body>
